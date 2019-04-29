@@ -13,12 +13,12 @@ $rc = public_holiday(Year,Month,Day);
 
 ### $rc['rc']
 
-$rc['rc']|説明||
+値|説明||
 -|-|-
-0|Weekday|平日
-1|Public holiday|国民の祝日
-2|Substitute holiday|振替休日
-3|National holiday|国民の休日
+0|平日|Weekday
+1|国民の祝日|Public holiday
+2|振替休日|Substitute holiday
+3|国民の休日|National holiday
 
 ### $rc['name']
 Public holiday name  (祝日名称)
