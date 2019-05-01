@@ -7,7 +7,7 @@ PHPで祝日を管理するためのライブラリ。
 $Year=2019;
 $Month=5;
 $Day = 1;
-$rc = public_holiday(Year,Month,Day);
+$rc = public_holiday($Year,$Month,$Day);
 
 ### $rc['rc']
 
@@ -19,10 +19,20 @@ $rc = public_holiday(Year,Month,Day);
 3|国民の休日|National holiday
 
 ### $rc['name']
-Public holiday name  (祝日名称)
+値|説明|
+-|-
+祝日名称|Public holiday name
 
 ### $rc['w']
-0-6: day of the week
+値|説明||
+-|-|-
+0|日|Sun
+1|月|Mon
+2|火|Tue
+3|水|Wed
+4|木|Thu
+5|金|Fri
+6|土|Sat
 
 # 更新履歴
-令和対応
+-令和対応
